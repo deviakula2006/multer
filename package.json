@@ -1,5 +1,5 @@
 {
-  "name": "multer-cloudinary",
+  "name": "multer",
   "version": "1.0.0",
   "type": "module",
   "main": "src/index.js",
@@ -7,8 +7,9 @@
     "start": "node src/index.js"
   },
   "dependencies": {
-    "cloudinary": "^1.41.0",
     "express": "^5.2.1",
-    "multer": "^1.4.5"
+    "multer": "^1.4.5",
+    "cloudinary": "^1.41.0",
+    "dotenv": "^16.4.5"
   }
 }
